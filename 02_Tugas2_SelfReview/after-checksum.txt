@@ -1,0 +1,5 @@
+
+> latihan-dependensi-build@1.0.0 checksum
+> node scripts/checksum.js
+
+1826 file, checksum gabungan: 5f0f7f9485b7c410b7f9e23e6e8b194aa15089878158a6ed46e202be4382b670

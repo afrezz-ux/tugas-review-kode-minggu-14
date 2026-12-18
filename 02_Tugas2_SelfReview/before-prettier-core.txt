@@ -1,0 +1,6 @@
+Checking formatting...
+[[33mwarn[39m] index.js
+[[33mwarn[39m] scripts/build.js
+[[33mwarn[39m] scripts/checksum.js
+[[33mwarn[39m] test/app.test.js
+[[33mwarn[39m] Code style issues found in 4 files. Run Prettier with --write to fix.

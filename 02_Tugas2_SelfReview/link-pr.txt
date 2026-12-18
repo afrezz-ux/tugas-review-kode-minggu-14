@@ -1,0 +1,8 @@
+Repository: https://github.com/afrezz-ux/Minggu-13-Afreiza-Danda-latihan-dependensi-build
+Branch: https://github.com/afrezz-ux/Minggu-13-Afreiza-Danda-latihan-dependensi-build/tree/refactor/standarisasi
+Pull Request: https://github.com/afrezz-ux/Minggu-13-Afreiza-Danda-latihan-dependensi-build/pull/6
+Commit: 1a2bd0ac9d38f56103e977e181dbc65ae27a08eb
+
+Status CI: 4/4 pemeriksaan lulus (lint, test, build, security-audit).
+Status PR: masih terbuka, belum di-merge.
+Node lokal v26.7.0 berbeda dari versi proyek 20.11.1; CI PR memvalidasi versi yang dipin.

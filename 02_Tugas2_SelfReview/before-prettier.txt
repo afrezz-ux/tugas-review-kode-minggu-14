@@ -1,0 +1,15 @@
+Checking formatting...
+[[33mwarn[39m] CHANGELOG.md
+[[33mwarn[39m] docs/dependencies.md
+[[33mwarn[39m] eslint.config.js
+[[33mwarn[39m] index.js
+[[33mwarn[39m] README.md
+[[33mwarn[39m] scripts/build.js
+[[33mwarn[39m] scripts/checksum.js
+[[33mwarn[39m] studi-kasus/build-tidak-reproducible/diagnosis.md
+[[33mwarn[39m] studi-kasus/dependency-hell/service-a/index.js
+[[33mwarn[39m] studi-kasus/dependency-hell/service-a/package.json
+[[33mwarn[39m] studi-kasus/dependency-hell/service-b/index.js
+[[33mwarn[39m] studi-kasus/dependency-hell/service-b/package.json
+[[33mwarn[39m] test/app.test.js
+[[33mwarn[39m] Code style issues found in 13 files. Run Prettier with --write to fix.

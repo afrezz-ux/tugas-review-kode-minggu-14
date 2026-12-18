@@ -1,0 +1,15 @@
+
+> latihan-dependensi-build@1.0.0 test
+> node --test test/app.test.js test/scripts.test.js
+
+✔ GET / mengembalikan status 200 dan pesan (38.4808ms)
+✔ buildProject writes the entry point and matching checksum (8.5716ms)
+✔ createChecksumManifest returns a stable checksum for nested dependency files (7.56ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 256.0001

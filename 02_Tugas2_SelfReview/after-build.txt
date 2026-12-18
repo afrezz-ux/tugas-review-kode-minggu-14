@@ -1,0 +1,5 @@
+
+> latihan-dependensi-build@1.0.0 build
+> node scripts/build.js
+
+Build selesai: 004a0df6092f7385b03ff4581bffc1e009e5baf7f8226de682fcbf62f5bffa53
